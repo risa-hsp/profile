@@ -380,3 +380,13 @@ body{font-size:16px}
 .campaign{font-size:13px;padding:6px 14px}
 .new-book-body h2{font-size:22px}
 }
+/* 幅の狭いスマホ（375pxなど）でもヘッダーメニューを1行に */
+@media(max-width:700px){
+.lp2 nav{flex-shrink:0}
+.lp2 nav a{white-space:nowrap}
+}
+@media(max-width:389px){
+.lp2 .header{padding-left:18px;padding-right:18px;gap:10px}
+.lp2 nav{gap:11px}
+.lp2 nav a,.lp2 nav a:first-child{font-size:11px;letter-spacing:.04em}
+}
