@@ -380,6 +380,19 @@ body{font-size:16px}
 .campaign{font-size:13px;padding:6px 14px}
 .new-book-body h2{font-size:22px}
 }
+/* 本棚：表紙を切らずに見せ、スマホでも大きめに。新刊マークは表紙の下へ */
+.shelf-book{flex-basis:160px}
+.shelf-book img,.shelf-book.square img{width:160px;height:256px;margin-top:0;object-fit:contain;object-position:center bottom;background:none;box-shadow:none;border-radius:0;filter:drop-shadow(0 8px 10px #3e453b24)}
+.shelf-book .badge{position:static;display:inline-block;margin-top:12px}
+.shelf-book .badge+.t{margin-top:6px}
+.shelf-book .t{font-size:14px}
+.shelf h3{line-height:1.6}
+@media(max-width:700px){
+.shelf-book{flex-basis:150px}
+.shelf-book img,.shelf-book.square img{width:150px;height:240px;margin-top:0}
+.shelf-book .t{font-size:13px}
+.portrait img{width:180px}
+}
 /* 幅の狭いスマホ（375pxなど）でもヘッダーメニューを1行に */
 @media(max-width:700px){
 .lp2 nav{flex-shrink:0}
