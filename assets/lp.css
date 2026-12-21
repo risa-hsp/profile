@@ -405,3 +405,6 @@ body{font-size:16px}
 .lp2 nav{gap:11px}
 .lp2 nav a,.lp2 nav a:first-child{font-size:11px;letter-spacing:.04em}
 }
+/* 漫画の章の見出し（ページのあいだに小さく） */
+.manga-chapter{text-align:center;font-family:var(--serif);font-size:14px;letter-spacing:.12em;color:var(--muted);margin:34px 0 14px}
+.manga-chapter:first-child{margin-top:0}
