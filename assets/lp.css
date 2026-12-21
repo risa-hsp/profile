@@ -386,10 +386,12 @@ body{font-size:16px}
 .shelf-book .badge{position:static;display:inline-block;margin-top:12px}
 .shelf-book .badge+.t{margin-top:6px}
 .shelf-book .t{font-size:14px}
+.shelf-book.square img{height:160px}
 .shelf h3{line-height:1.6}
 @media(max-width:700px){
 .shelf-book{flex-basis:150px}
 .shelf-book img,.shelf-book.square img{width:150px;height:240px;margin-top:0}
+.shelf-book.square img{height:150px}
 .shelf-book .t{font-size:13px}
 .portrait img{width:180px}
 }
