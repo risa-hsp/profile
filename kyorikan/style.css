@@ -72,7 +72,7 @@ em{font-style:normal;color:var(--gold)}
 .type p{margin:0!important;font-size:15px;line-height:1.9}
 
 /* 診断結果メールの見本 */
-.sample-sec{padding-top:0}
+.sample-sec{padding-top:0}.sec:not(.band)+.sample-sec{padding-top:44px}
 .sample{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:14px;padding:24px 22px 12px;margin:0 0 14px;box-shadow:0 20px 40px -32px #3a2a2055}
 .sample h3{font-size:18px;line-height:1.7;margin:0 0 14px;color:var(--green);text-align:center}
 .sample h4{font-size:15px;line-height:1.7;margin:22px 0 6px;color:var(--gold)}
