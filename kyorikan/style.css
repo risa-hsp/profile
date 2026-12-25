@@ -71,6 +71,16 @@ em{font-style:normal;color:var(--gold)}
 .type h3{font-size:18px;margin:0 0 6px;color:var(--green)}
 .type p{margin:0!important;font-size:15px;line-height:1.9}
 
+/* 診断結果メールの見本 */
+.sample-sec{padding-top:0}
+.sample{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:14px;padding:24px 22px 12px;margin:0 0 14px;box-shadow:0 20px 40px -32px #3a2a2055}
+.sample h3{font-size:18px;line-height:1.7;margin:0 0 14px;color:var(--green);text-align:center}
+.sample h4{font-size:15px;line-height:1.7;margin:22px 0 6px;color:var(--gold)}
+.sample p{font-size:15px;line-height:1.95}
+.sample .sample-catch,.sample .sample-end{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px}
+.sample .sample-end{border-top:1px solid var(--line);padding-top:16px;margin-top:20px}
+.sample ul{margin:0;padding:0 0 0 1.2em;font-size:15px;line-height:1.95}
+
 /* 診断の案内 */
 .sec-cta{padding:20px 0}
 .cta-box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 20px 24px;margin:24px 0;text-align:center;box-shadow:0 20px 40px -32px #3a2a2055;position:relative;z-index:1}
